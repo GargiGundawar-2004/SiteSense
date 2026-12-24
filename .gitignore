@@ -14,11 +14,9 @@ env/
 # Training runs & checkpoints (large files > 100MB rejected by GitHub)
 runs/
 *.pt
+!models/*.pt
 *.cache
 
-# Detection output videos & images
-detection/outputs/
-detection_*/outputs/
 
 
 # OS / Editor
